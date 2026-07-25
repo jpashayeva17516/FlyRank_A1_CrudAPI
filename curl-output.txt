@@ -1,0 +1,6 @@
+POST /reset 200 {"status":"reset"}
+POST /tasks 201 {"id":4,"title":"Write report","done":false}
+GET /tasks/4 200 {"id":4,"title":"Write report","done":false}
+PUT /tasks/4 200 {"id":4,"title":"Write report updated","done":true}
+DELETE /tasks/4 204 
+GET /tasks/4 404 {"error":"Task 4 not found"}
